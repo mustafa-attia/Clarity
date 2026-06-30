@@ -1,0 +1,213 @@
+@media screen and (max-width: 1200px) {
+  .image-wrapper,
+  .img-bg-box,
+  .home-img {
+    width: 600px;
+    height: 600px;
+  }
+
+  .image-wrapper {
+    margin-top: 50px;
+  }
+
+  figure {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .service-card {
+    height: auto;
+    width: 280px;
+  }
+
+  .dropdown-menu {
+    max-height: 400px;
+    overflow-y: auto;
+  }
+
+  .navbar .nav-btns {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .navbar .nav-btns a:first-child {
+    width: 100%;
+    border: 1px solid #ced4da;
+    color: #364153;
+    border-radius: 25px;
+    padding: 8px 0;
+  }
+
+  .navbar .nav-btns a:first-child:hover {
+    color: #ea580c;
+  }
+
+  .container {
+    padding-left: 40px !important;
+    padding-right: 40px !important;
+  }
+
+  #home {
+    display: flex;
+    align-items: center;
+  }
+
+  .home-img {
+    display: flex !important;
+  }
+
+  #home .home-caption h1 {
+    font-size: 2.9rem;
+    font-weight: 800;
+  }
+
+  #home .home-caption p {
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 28px !important;
+  }
+
+  #home .btns {
+    display: flex;
+    align-items: center;
+    width: 100%;
+  }
+
+  #home .btns .home-btn-1 {
+    padding: 1.1rem 2rem;
+    font-size: 0.9rem;
+  }
+
+  #home .btns .home-btn-2 {
+    padding: 1rem 2.2rem;
+    font-size: 1rem;
+  }
+
+  .services-btn {
+    padding-left: 0 !important;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .services-title h2 {
+    font-size: 1.6rem;
+    font-weight: 900;
+    color: #7c2d12;
+    margin-top: 15px;
+  }
+  .services-title p {
+    font-size: 1.1rem;
+  }
+
+}
+
+@media screen and (max-width: 992px) {
+  #home .home-caption h1 {
+    font-size: 2.2rem;
+  }
+
+  .image-wrapper,
+  .img-bg-box,
+  .home-img {
+    width: 450px;
+    height: 450px;
+  }
+
+  figure {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .image-wrapper {
+    margin-top: 60px;
+  }
+
+  .box-1 {
+    width: 80px;
+    height: 80px;
+  }
+
+  .box-2 {
+    width: 70px;
+    height: 70px;
+  }
+
+  span.home-label {
+    font-size: 12px;
+    font-weight: 500;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .service-card {
+    width: auto !important;
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .container {
+    padding-left: 15px !important;
+    padding-right: 15px !important;
+  }
+
+  #home .home-caption p {
+    font-size: 1.1rem;
+  }
+
+  #home .btns {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .home-details .details-item h3 {
+    font-size: 26px;
+    font-weight: 700;
+  }
+
+  .home-details .details-item span {
+    font-size: 14px;
+    font-weight: 400;
+  }
+
+  .image-wrapper,
+  .img-bg-box,
+  .home-img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    aspect-ratio: 1;
+  }
+
+  figure {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .image-wrapper {
+    margin-top: 40px;
+  }
+
+  #home .btns button {
+    width: 100%;
+  }
+
+  .home-btn-1 {
+    margin-right: 0 !important;
+  }
+
+  .box-1 {
+    height: 70px;
+    width: 70px;
+  }
+
+  .box-2 {
+    width: 65px;
+    height: 65px;
+  }
+}
